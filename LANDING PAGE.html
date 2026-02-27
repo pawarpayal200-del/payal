@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payal Portfolio</title>
+
+<style>
+/* ===== RESET ===== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+    background:#1f2933;
+    padding:18px 70px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav h2{
+    color:white;
+    font-size:22px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:#d1d5db;
+    text-decoration:none;
+    font-size:14px;
+}
+
+nav ul li a:hover{
+    color:#60a5fa;
+}
+
+/* ===== HERO SECTION ===== */
+.payalimage{
+    background:linear-gradient(to right,#111827,#1f2933);
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:90px 70px;
+}
+
+.payal-content{
+    max-width:550px;
+}
+
+.payal-content h1{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.payal-content span{
+    color:#60a5fa;
+}
+
+.payal-content p{
+    line-height:1.8;
+    color:#d1d5db;
+    margin-bottom:30px;
+    font-size:15px;
+}
+
+.payal-content button{
+    padding:12px 28px;
+    background:#60a5fa;
+    border:none;
+    color:#111827;
+    font-weight:600;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.payal-content button:hover{
+    background:#3b82f6;
+}
+
+/* IMAGE */
+.payal-photo img{
+    width:320px;
+    border-radius:12px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.4);
+}
+
+/* ===== ABOUT ===== */
+.about{
+    padding:80px 70px;
+    background:#f9fafb;
+}
+
+.about-text{
+    max-width:850px;
+    margin:auto;
+    text-align:center;
+}
+
+.about-text h2{
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+.about-text p{
+    color:#4b5563;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.about-text button{
+    padding:10px 26px;
+    border:none;
+    background:#1f2933;
+    color:white;
+    cursor:pointer;
+    border-radius:4px;
+}
+
+.about-text button:hover{
+    background:#111827;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    background:#111827;
+    color:#9ca3af;
+    text-align:center;
+    padding:15px;
+    font-size:14px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:900px){
+    .payalimage{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .payal-photo img{
+        margin-top:30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h2>Payal Portfolio</h2>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="payalimage">
+    <div class="payal-content">
+        <h1><span>Payal Pawar</span></h1>
+        <p>
+            Enthusiastic and detail-oriented IT Engineering student with strong
+            skills in Python, Java, PHP, SQL, and Web Development. Passionate about
+            building efficient, scalable, and real-world applications.
+        </p>
+        <button>Hire Me</button>
+    </div>
+
+    <div class="payal-photo">
+        <img src="Payal Photo.jpeg" alt="Payal Pawar">
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+    <div class="about-text">
+        <h2>About Me</h2>
+        <p>
+            I am Payal Pawar, currently pursuing a Bachelor of Engineering in
+            IT Engineering from GSMCOE College of Engineering Pune
+        </p>
+        <p>
+            I have completed a Python internship at Microcare Computer Systems and
+            worked on real-time projects such as Medicine Tracker, Hotel Food
+            Donation Management System, Online MCQ Test Website, and Digital
+            Notice Board System.
+        </p>
+        <button>Download CV</button>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 | Designed by Payal
+</footer>
+
+</body>
+</html>
